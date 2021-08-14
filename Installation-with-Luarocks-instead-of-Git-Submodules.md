@@ -18,9 +18,9 @@ luarocks install nvim-client
 
 
 Append luarocks paths to the xplr lua environment:
+
 add this to `~/.config/xplr/plugins/init.lua` before requiring plugins:
 
-at to top of init.lua:
 ```lua
   local handle = io.popen("luarocks path --lr-path")
     local luarocks_path = handle:read("*a")
