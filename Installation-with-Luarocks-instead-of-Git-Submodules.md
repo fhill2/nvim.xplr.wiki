@@ -1,6 +1,6 @@
 # Installation with Luarocks instead of Git submodules
 
-### Installing Luarocks with Hererocks 
+### Installing Luarocks with Hererocks or manually
 I recommend installing Luarocks using Hererocks.
 
 you can install Hererocks through:
