@@ -1,6 +1,6 @@
 # Installation with Luarocks instead of Git submodules
 
-### Installing Luarocks with Hererocks (recommended)
+### Installing Luarocks with Hererocks 
 I recommend installing Luarocks using Hererocks.
 
 you can install Hererocks through:
@@ -11,13 +11,13 @@ you can install Hererocks through:
 once installed, you can install Luarocks with it.
 
 
-#### Install Luarocks and required packages
+### Install Luarocks and required packages
 ```bash
 luarocks install nvim-client
 ```
 
 
-Append luarocks paths to the xplr lua environment:
+### Append luarocks paths to the xplr lua environment:
 
 add this to `~/.config/xplr/plugins/init.lua` before requiring plugins:
 
